@@ -7,7 +7,7 @@
 Animación 2D en SVG de un mono portero que niega el acceso y muestra la tarjeta
 **«No estás en la lista»**. Sin dependencias externas y con tema claro/oscuro.
 
-![Vista previa del Mono Portero](assets/preview.png)
+![Vista previa animada del Mono Portero](assets/preview.gif)
 
 </div>
 
@@ -24,7 +24,8 @@ Animación 2D en SVG de un mono portero que niega el acceso y muestra la tarjeta
 ```text
 .
 ├── assets/
-│   ├── preview.png                 # Imagen de portada
+│   ├── preview.gif                 # Vista previa animada (portada del README)
+│   ├── preview.png                 # Imagen estática de portada
 │   ├── mono-solo.svg               # SVG animado independiente
 │   └── no-estas-en-la-lista.mp4    # Video de demostración (~5 s)
 ├── web/
