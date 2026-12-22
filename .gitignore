@@ -1,0 +1,18 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Copias comprimidas y temporales
+*.7z
+*.tmp
+
+# Dependencias / builds si se integra en un proyecto React
+node_modules/
+dist/
